@@ -1,53 +1,80 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
 export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
-  },
+  bg: '#070E1B',
+  bgCard: '#0E1E33',
+  bgCardAlt: '#112240',
+  bgCardLight: '#162B4A',
+  bgInput: '#0A1628',
+  border: '#1A3050',
+  borderLight: '#243D5C',
+  primary: '#4F74FF',
+  primaryDark: '#3A5CD9',
+  primaryLight: '#6B8DFF',
+  primaryGlow: 'rgba(79, 116, 255, 0.18)',
+  teal: '#14B8A6',
+  green: '#22C55E',
+  greenDark: '#16A34A',
+  orange: '#F97316',
+  red: '#EF4444',
+  purple: '#A855F7',
+  amber: '#F59E0B',
+  pink: '#EC4899',
+  cyan: '#06B6D4',
+  indigo: '#6366F1',
+  lime: '#84CC16',
+  success: '#22C55E',
+  warning: '#F59E0B',
+  error: '#EF4444',
+  info: '#38BDF8',
+  text: '#F1F5F9',
+  textMuted: '#94A3B8',
+  textDim: '#475569',
+  tileBlue: '#1E3A8A',
+  tileTeal: '#134E4A',
+  tileGreen: '#14532D',
+  tileOrange: '#7C2D12',
+  tilePurple: '#581C87',
+  tileRed: '#7F1D1D',
+  tileAmber: '#713F12',
+  tilePink: '#831843',
+  tileCyan: '#164E63',
+  tabBg: '#080F1D',
+  tabActive: '#4F74FF',
+  tabInactive: '#475569',
+  white: '#FFFFFF',
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export const Spacing = { xs: 4, sm: 8, md: 16, lg: 24, xl: 32, xxl: 48 };
+
+export const Radius = { sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, round: 999 };
+
+export const Shadow = {
+  card: { shadowColor: '#000', shadowOffset: { width: 0, height: 4 }, shadowOpacity: 0.35, shadowRadius: 10, elevation: 6 },
+  strong: { shadowColor: '#000', shadowOffset: { width: 0, height: 8 }, shadowOpacity: 0.5, shadowRadius: 20, elevation: 12 },
+  glow: { shadowColor: '#4F74FF', shadowOffset: { width: 0, height: 4 }, shadowOpacity: 0.4, shadowRadius: 12, elevation: 8 },
+};
+
+export const Typography = {
+  h1: { fontSize: 28, fontWeight: '700' as const },
+  h2: { fontSize: 22, fontWeight: '700' as const },
+  h3: { fontSize: 18, fontWeight: '600' as const },
+  h4: { fontSize: 16, fontWeight: '600' as const },
+  h5: { fontSize: 15, fontWeight: '600' as const },
+  body: { fontSize: 14, fontWeight: '400' as const },
+  bodyMd: { fontSize: 14, fontWeight: '500' as const },
+  bodySemi: { fontSize: 14, fontWeight: '600' as const },
+  caption: { fontSize: 12, fontWeight: '400' as const },
+  captionMd: { fontSize: 12, fontWeight: '500' as const },
+  small: { fontSize: 11, fontWeight: '400' as const },
+  tiny: { fontSize: 10, fontWeight: '500' as const },
+};
+
+export const Gradients = {
+  primary: ['#4F74FF', '#7C5CFF'] as const,
+  green: ['#22C55E', '#16A34A'] as const,
+  orange: ['#F97316', '#EA580C'] as const,
+  purple: ['#A855F7', '#7C3AED'] as const,
+  teal: ['#14B8A6', '#0D9488'] as const,
+  red: ['#EF4444', '#DC2626'] as const,
+  amber: ['#F59E0B', '#D97706'] as const,
+  header: ['#0F2040', '#070E1B'] as const,
+};
